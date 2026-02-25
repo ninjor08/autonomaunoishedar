@@ -1,0 +1,38 @@
+<div class="contenedor">
+  <h2>Login</h2>
+
+  <form (ngSubmit)="ingresar()">
+
+    <label>Email</label>
+    <input
+      type="email"
+      [(ngModel)]="email"
+      name="email"
+      placeholder="admin@ishedar.com"
+      required
+    />
+
+    <label>Password</label>
+    <input
+      type="password"
+      [(ngModel)]="password"
+      name="password"
+      placeholder="1234"
+      required
+    />
+
+    <button type="submit">Ingresar</button>
+
+  </form>
+
+  <p class="mensaje" *ngIf="mensaje">{{ mensaje }}</p>
+
+  <p class="ayuda">
+    <strong>Usuarios de prueba:</strong><br />
+    admin@ishedar.com / 1234<br />
+    cliente@ishedar.com / 1234
+  </p>
+
+  <a class="volver" routerLink="/">Volver al Home</a>
+</div>
+

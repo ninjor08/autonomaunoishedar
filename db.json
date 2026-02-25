@@ -1,0 +1,42 @@
+{
+  "users": [
+    { "id": 1, "nombre": "Admin", "email": "admin@ishedar.com", "password": "1234", "rol": "admin" },
+    { "id": 2, "nombre": "Cliente", "email": "cliente@ishedar.com", "password": "1234", "rol": "cliente" }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Kit de Seguridad Industrial (EPP)",
+      "descripcion": "Casco, guantes, gafas y protección auditiva para operaciones en campo.",
+      "precio": 120.0,
+      "stock": 25,
+      "imagenUrl": "https://www.medvidasalud.com/wp-content/uploads/epp-medvida-salud-ocupacional.webp"
+    },
+    {
+      "id": 2,
+      "nombre": "Válvula de Control 2 pulgadas",
+      "descripcion": "Válvula para control de flujo en líneas de producción y pruebas.",
+      "precio": 380.0,
+      "stock": 10,
+      "imagenUrl": "https://cdn.pixabay.com/photo/2014/12/14/07/00/valve-567839_1280.jpg"
+    }
+  ],
+  "servicios": [
+    {
+      "id": 1,
+      "nombre": "Cabezales de pozo",
+      "descripcion": "Estructura para ayudar a producir después de la perforación (Wellhead).",
+      "precio": 45000,
+      "imagen": "https://st2.depositphotos.com/1000944/8666/i/450/depositphotos_86662526-stock-photo-wellhead.jpg",
+      "estado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Inspección de tuberías",
+      "descripcion": "Inspección con estándares y normas internacionales.",
+      "precio": 12000,
+      "imagen": "https://cdn.inspenet.com/New-pipeline-integrity-testing-service.jpg",
+      "estado": false
+    }
+  ]
+}

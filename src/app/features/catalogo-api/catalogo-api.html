@@ -1,0 +1,33 @@
+<div class="contenedor">
+  <div class="encabezado">
+    <h2>Catálogo (API Local)</h2>
+    <div class="acciones">
+      <a routerLink="/" class="link">Home</a>
+      <a routerLink="/productos" class="link">Ver página Productos (original)</a>
+      <button class="btn" (click)="cerrarSesion()">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <p class="nota">
+    Esta pantalla consume datos desde <strong>db.json</strong> usando <strong>json-server</strong>.
+  </p>
+
+  <p *ngIf="cargando">Cargando productos...</p>
+  <p class="error" *ngIf="error">{{ error }}</p>
+
+  <div class="grid" *ngIf="!cargando && !error">
+    <div class="card" *ngFor="let p of productos">
+      <img *ngIf="p.imagenUrl" [src]="p.imagenUrl" [alt]="p.nombre" />
+      <div class="info">
+        <h3>{{ p.nombre }}</h3>
+        <p class="desc">{{ p.descripcion }}</p>
+        <p class="precio">$ {{ p.precio }}</p>
+        <p class="stock" *ngIf="p.stock !== undefined">Stock: {{ p.stock }}</p>
+      </div>
+    </div>
+  </div>
+
+  <p *ngIf="!cargando && !error && productos.length === 0">
+    No hay productos en la API. Revisa el archivo <strong>db.json</strong>.
+  </p>
+</div>
