@@ -1,59 +1,24 @@
-# Ishedarpetroleum
+# ACTIVIDAD AUTÓNOMA 1 - DARIO ALEXANDER HERRERA
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.3.
+## Desarrollo de Login con Autenticación Local y Protección de Rutas en Angular
 
-## Development server
+### Descripción del Proyecto
+Este proyecto consiste en el desarrollo de un componente de inicio de sesión (Login) en Angular que permite autenticar usuarios mediante una API local simulada utilizando JSON Server. 
+Se implementó un sistema de protección de rutas mediante guardianes (Guards), garantizando que únicamente los usuarios autenticados puedan acceder a las secciones protegidas de la aplicación.
 
-To start a local development server, run:
+### Objetivo
 
-```bash
-ng serve
-```
+Desarrollar un sistema de autenticación local en Angular que permita:
+- Validar credenciales desde una API local.
+- Proteger rutas mediante Guards.
+- Gestionar el estado de autenticación del usuario.
+- Consumir datos desde un único archivo JSON.
+- Publicar el proyecto en GitHub.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Estructura del Proyecto
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- login → Componente de autenticación.
+- auth.service.ts → Servicio para validación de credenciales.
+- auth.guard.ts → Guard para proteger rutas.
+- db.json → Base de datos local (usuarios y productos).
+- catalogo-api → Consumo de productos desde la API local.
